@@ -1,1 +1,3 @@
 # vr-simulation-assets
+
+"Casement Window" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
